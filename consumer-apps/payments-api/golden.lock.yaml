@@ -1,0 +1,16 @@
+# payments-api — Maven consumer subscribed to golden Artifactory
+# Team: Payments Platform
+# Auto-update: true
+
+golden_subscription:
+  registry: https://artifactory.example.local/artifactory/libs-golden-local
+  packages:
+    - org.apache.logging.log4j:log4j-core
+    - org.springframework:spring-core
+    - com.fasterxml.jackson.core:jackson-databind
+
+# Resolved from Golden Version catalog (demo lock)
+dependencies:
+  org.apache.logging.log4j:log4j-core: "2.24.3"
+  org.springframework:spring-core: "6.2.3"
+  com.fasterxml.jackson.core:jackson-databind: "2.18.2"
