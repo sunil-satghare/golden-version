@@ -1,0 +1,10 @@
+# risk-scoring-service — PyPI golden subscriber
+# Team: Risk & Fraud
+
+[golden]
+index-url = https://artifactory.example.local/artifactory/api/pypi/pypi-golden-local/simple/
+auto-update = true
+
+# pinned from golden catalog (urllib3 may drift while candidate scans)
+requests==2.32.3
+urllib3==2.2.2
